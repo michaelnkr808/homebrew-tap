@@ -1,0 +1,20 @@
+name: install
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  brew:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - run: brew install michaelnkr808/tap/arbor
+      - run: arbor --version
+      - run: tmux -V
+      - run: brew test michaelnkr808/tap/arbor
+      - run: brew audit --strict michaelnkr808/tap/arbor
