@@ -4,6 +4,8 @@ class Arbor < Formula
   version "0.1.1"
   license "MIT"
 
+  depends_on "tmux"
+
   on_macos do
     on_arm do
       url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.1/arbor-macos-arm64.tar.gz"
@@ -25,8 +27,6 @@ class Arbor < Formula
       sha256 "9a883ee793408e2ddc429b11ea2b739b46c2b2ed424f40ae1276ecfc4fcfcd70"
     end
   end
-
-  depends_on "tmux"
 
   def install
     bin.install "arbor"
