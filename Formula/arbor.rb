@@ -1,7 +1,6 @@
 class Arbor < Formula
   desc "Desk for the coding agents you run in tmux"
   homepage "https://arborcli.dev"
-  version "0.1.1"
   license "MIT"
 
   depends_on "tmux"
