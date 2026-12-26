@@ -7,23 +7,23 @@ class Arbor < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.2/arbor-macos-arm64.tar.gz"
-      sha256 "3d8d2f4410a34a818be58e39cd686d1b7aaea4f15a3afbfe095a79d10ea94424"
+      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.3/arbor-macos-arm64.tar.gz"
+      sha256 "a1ddcc9f089ba7c13598cca91ecb4102c63d5a4b6227b89e819f2ae5b49e1d09"
     end
     on_intel do
-      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.2/arbor-macos-amd64.tar.gz"
-      sha256 "9dc5c35366fa1e1d88ba790e90503b30372dc71a0c9f618a27d109f5b0abb37e"
+      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.3/arbor-macos-amd64.tar.gz"
+      sha256 "8540134b85f2881b7881a8dfd7f5cda3cbaeb38a03f4d9d390bd136f00787829"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.2/arbor-linux-arm64.tar.gz"
-      sha256 "58080d338993971e788915c9efaeef304d85d94f779e83396a197d4dd8336f5e"
+      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.3/arbor-linux-arm64.tar.gz"
+      sha256 "ee0666609d202a4bd7b67b94c8eaaf0a7274aee148554008e9206fc480b522a7"
     end
     on_intel do
-      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.2/arbor-linux-amd64.tar.gz"
-      sha256 "de98dc0d8c69985693e525a4f4acc860cc9e3927411792f0d100e074b7c945a4"
+      url "https://github.com/michaelnkr808/arbor/releases/download/v0.1.3/arbor-linux-amd64.tar.gz"
+      sha256 "5876b149da3cb8c7c758b0a2a3254e40ac85f7c8f0343fa1e32e7120d3f5aa52"
     end
   end
 
